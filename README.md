@@ -3,11 +3,11 @@
 TEPodcast lets you browse and listen to weekly audio editions of The Economist on your device.
 
 # Main Features
-Browse weekly editions, search episode titles, and filter by category.
-Stream episodes, seek through playback, and repeat the current episode.
-Download episodes for offline listening where local storage is supported.
-Choose Light or Dark mode, list or grid view, and a compact player.
-Save playback and display preferences between launches.
+- Browse weekly editions, search episode titles, and filter by category.    
+- Stream episodes, seek through playback, and repeat the current episode.    
+- Download episodes for offline listening where local storage is supported.    
+- Choose Light or Dark mode, list or grid view, and a compact player.    
+- Save playback and display preferences between launches.    
 
 ## Download
 
